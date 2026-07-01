@@ -1,0 +1,13 @@
+<div class="buscador">
+  <input type="text"
+         [(ngModel)]="filtroNombre"
+         (input)="aplicarFiltro()"
+         placeholder="Buscar producto...">
+
+  <select [(ngModel)]="filtroCategoria" (change)="aplicarFiltro()">
+    <option [ngValue]="null">Todas las categorías</option>
+    <option *ngFor="let cat of categorias" [ngValue]="cat.idCategoria">
+      {{ cat.nombre }}
+    </option>
+  </select>
+</div>

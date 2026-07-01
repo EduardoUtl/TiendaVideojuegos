@@ -1,0 +1,11 @@
+<app-buscador (filtroChange)="aplicarFiltro($event)"></app-buscador>
+
+<div class="productos-grid">
+  <div *ngFor="let producto of productosFiltrados" class="producto-card">
+    <img [src]="producto.imagen" alt="{{ producto.nombre }}">
+    <h3>{{ producto.nombre }}</h3>
+    <p>{{ producto.descripcion }}</p>
+    <strong>${{ producto.precio }}</strong>
+    <p><em>{{ producto.categoriaNombre }}</em></p>
+  </div>
+</div>

@@ -1,0 +1,14 @@
+.footer {
+  background: #111322;
+  color: #cbd5e1;
+  text-align: center;
+  padding: 2rem;
+  border-top: 2px solid #7c3aed;
+  margin-top: 3rem;
+}
+
+.footer p:first-child {
+  color: #fff;
+  font-weight: bold;
+  font-size: 1.2rem;
+}

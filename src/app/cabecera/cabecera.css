@@ -1,0 +1,40 @@
+.cabecera {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #111322;
+  padding: 1rem 3rem;
+  border-bottom: 2px solid #7c3aed;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo img {
+  height: 50px;
+}
+
+.logo h1 {
+  font-size: 1.5rem;
+  color: #fff;
+  margin: 0;
+}
+
+.navegacion a {
+  margin-left: 1.5rem;
+  text-decoration: none;
+  color: #cbd5e1;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.navegacion a:hover,
+.navegacion a.activo {
+  color: #a78bfa;
+}

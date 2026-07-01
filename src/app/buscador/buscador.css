@@ -1,0 +1,25 @@
+.buscador {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  background: #181a2e;
+  padding: 1rem;
+  border-radius: 14px;
+  border: 1px solid #2d3150;
+}
+
+.buscador input,
+.buscador select {
+  flex: 1;
+  padding: 0.9rem;
+  border: 1px solid #3b3f63;
+  border-radius: 10px;
+  background: #0f1020;
+  color: #fff;
+  outline: none;
+}
+
+.buscador input:focus,
+.buscador select:focus {
+  border-color: #7c3aed;
+}
